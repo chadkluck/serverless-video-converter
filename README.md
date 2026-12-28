@@ -262,7 +262,13 @@ When extending, it is important to maintain separation of concerns. Think of sep
 
 [Ideas](./docs/README-Ideas-For-Extending.md)
 
+## Contributing
+
+Bug reports and ideas are welcome through GitHub Issues. This project is meant to be extended, so most new features are best built as your own fork or add-on. Pull requests are accepted only when coordinated with the owner first. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## AI Context
+
+This repository is developed with [Kiro](https://kiro.dev) using spec-driven development, and uses the steering, skills, and MCP server provided by the Atlantis platform. Changes are planned in `.kiro/specs/` before code is written.
 
 See [AGENTS.md](AGENTS.md) for important context and guidelines for AI-generated code in this repository.
 

@@ -18,12 +18,16 @@ It is the responsibility of the developer/maintainer of any repository that was 
 
 ## Reporting a Vulnerability
 
-This repository was created using [chadkluck/serverless-video-converter](https://github.com/chadkluck/serverless-video-converter) as a template.
+This repository was created using [63klabs Atlantis Starter #01](https://github.com/63Klabs/atlantis-starter-01-basic-apigw-lambda-py) as a template.
 
 ### Starter Code
 
-If a developer using serverless-video-converter finds a **vulnerability in the code or configuration provided by the starter**, they are encouraged to report it using the [Security and quality](https://github.com/chadkluck/serverless-video-converter/security) section of the original GitHub repository.
+If you find a **vulnerability in the code or configuration provided by the starter**, please to report it using the [Atlantis Starter #01 Security and quality](https://github.com/63Klabs/atlantis-starter-01-basic-apigw-lambda-py/security) section of the starter GitHub repository.
 
-### Custom Code
+### Video Converter
 
-If a developer or end user discovers a **vulnerability in modified starter code** then they are encouraged to report it using the methods described in the repository from which they retrieved the code.
+If you discover a **vulnerability in code specific to the video converter application** then you are encouraged to report it using the [Serverless Video Converter Security and quality](https://github.com/chadkluck/serverless-video-converter/security) section of the video converter GitHub repository.
+
+### Third Party Custom Code
+
+If this repository was NOT cloned from chadkluck/serverless-video-converter and the vulnerability is not present in the 63Klabs Starter 01 or chadkluck/serverless-video-converter, then report it to the repository it was cloned from.

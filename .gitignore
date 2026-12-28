@@ -1,20 +1,36 @@
 # Ignore the git and zip files we use
 .*
 *.zip
+*.log
+
+# Ignore any virtual environments
+venv*
+.venv*
+.ve*
 
 # Ignore program and OS files
 .vscode
 *.DS_Store
 *desktop.ini
-package-lock.json
 
 # If you need to remove .DS_Store
 # find . -name .DS_Store -print0 | xargs -0 git rm -f --ignore-unmatch
 
-# Ignore 
+# Ignore dependencies and build artifacts
+audit-report.json
 node_modules/
 __pycache__/
 *.py[cod]
 
+# Test coverage directories
+coverage/
+coverage-jest/
+.nyc_output/
+
+# Reports of scripts/verify-coldstart.mjs (live-function verification)
+.verify-output/
+# Keep important dotfiles
 !.gitignore
 !.github
+!.kiro
+!.kiro/**/.config.kiro
