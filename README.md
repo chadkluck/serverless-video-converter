@@ -284,4 +284,4 @@ See [CHANGELOG.md](./CHANGELOG.md)
 
 ## Author
 
-This application was developed by Chad Kluck (https://chadkluck.me) and is provided as open source under the MIT License. Feel free to use and modify it as needed.
+This application was developed by Chad Kluck (https://chadkluck.me) and is provided as open source under the [MIT License](LICENSE.md). Feel free to use and modify it as needed.

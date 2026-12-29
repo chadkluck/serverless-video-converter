@@ -48,7 +48,7 @@ This project is designed to be extended by its users. To build on it:
 
 - **Prefer an add-on over changing the core.** A separate stack or service that connects through events, outputs, or tags lets you keep taking updates from this repository. Keep each service focused on one job.
 - **Fork it** when you need to change the core. Your fork is yours to develop in whatever direction you choose.
-- **Keep the license notice.** The project is under the MIT License. Keep the copyright and license notice in copies and substantial portions.
+- **Keep the license notice.** The project is under the MIT License (see the `LICENSE` or `LICENSE.md` file). Keep the copyright and license notice in copies and substantial portions.
 - **Own your fork's security.** [SECURITY.md](SECURITY.md) explains what maintainers of copies and forks are responsible for.
 - **Share it.** If you publish an add-on or fork that others could use, open an issue with a link. I may list it in the README.
 
